@@ -50,5 +50,25 @@ The actor produces a structured dataset ideal for CRM integration:
 *   **Job Details**: Title, Description (Markdown), Location
 *   **Lead Contacts**: Name, Phone, Email (when available)
 
+### Sample JSON Output
+
+```json
+{
+  "job_title": "Head of National Sales Management",
+  "company_name": "Fronius Schweiz AG",
+  "city": "Rümlang",
+  "zip": "8153",
+  "published_at": "2025-10-16T12:33:58+02:00",
+  "job_description": "# Aufgaben und Verantwortlichkeiten\n\n**Fachliche Aufgaben...",
+  "job_industry": "Verkaufsleiter",
+  "contact_mail": "jobs@example.com",
+  "company_website": "https://fronius.wd3.myworkdayjobs.com/...",
+  "contact_person": "Max Mustermann",
+  "contact_tel": "+41 44 123 45 67",
+  "job_url": "https://www.jobs.ch/de/stellenangebote/detail/...",
+  "source": "https://www.jobs.ch/de/stellenangebote/?term=elektriker"
+}
+```
+
 ---
 *Built to demonstrate Apify Actor development capabilities.*
