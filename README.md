@@ -1,3 +1,4 @@
+<img width="808" height="412" alt="image" src="https://github.com/user-attachments/assets/2ae1c25c-bc30-4e66-a1b8-d71f4e579ca9" />
 # 🇨🇭 Job.ch Daily Scraper (Apify Actor)
 
 ![Apify](https://img.shields.io/badge/Apify-Actor-orange?style=for-the-badge&logo=apify)
@@ -65,10 +66,12 @@ The actor produces a structured dataset ideal for CRM integration:
   "company_website": "https://fronius.wd3.myworkdayjobs.com/...",
   "contact_person": "Max Mustermann",
   "contact_tel": "+41 44 123 45 67",
-  "job_url": "https://www.jobs.ch/de/stellenangebote/detail/...",
+  "job_url": "https://www.jobs.ch/de/stellenangebote/detail/.
+..",
   "source": "https://www.jobs.ch/de/stellenangebote/?term=elektriker"
 }
 ```
+<img width="1615" height="823" alt="Screenshot 2025-12-31 101905" src="https://github.com/user-attachments/assets/634bbef1-7048-4836-8a67-af9f8bce338f" />
 
 ---
 *Built to demonstrate Apify Actor development capabilities.*
