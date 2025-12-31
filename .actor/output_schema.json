@@ -1,0 +1,92 @@
+{
+  "actorSpecification": 1,
+  "views": {
+    "overview": {
+      "title": "Jobs Overview",
+      "transformation": {
+        "fields": [
+          "job_url",
+          "source",
+          "job_title",
+          "company_name",
+          "street",
+          "zip",
+          "city",
+          "country_code",
+          "company_website",
+          "contact_person",
+          "contact_tel",
+          "contact_mail",
+          "job_description",
+          "published_at",
+          "crawled_at"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "job_url": {
+            "label": "Job Link",
+            "format": "link"
+          },
+          "source": {
+            "label": "Source URL",
+            "format": "link"
+          },
+          "job_title": {
+            "label": "Job Title",
+            "format": "text"
+          },
+          "company_name": {
+            "label": "Company Name",
+            "format": "text"
+          },
+          "street": {
+            "label": "Street Address",
+            "format": "text"
+          },
+          "zip": {
+            "label": "Zip Code",
+            "format": "text"
+          },
+          "city": {
+            "label": "City",
+            "format": "text"
+          },
+          "country_code": {
+            "label": "Country Code",
+            "format": "text"
+          },
+          "company_website": {
+            "label": "Company Website",
+            "format": "text"
+          },
+          "contact_person": {
+            "label": "Contact Person Name",
+            "format": "text"
+          },
+          "contact_tel": {
+            "label": "Contact Person Phone",
+            "format": "text"
+          },
+          "contact_mail": {
+            "label": "Application Email",
+            "format": "text"
+          },
+          "job_description": {
+            "label": "Job Description",
+            "format": "text"
+          },
+          "published_at": {
+            "label": "Published At",
+            "format": "text"
+          },
+          "crawled_at": {
+            "label": "Crawled At",
+            "format": "text"
+          }
+        }
+      }
+    }
+  }
+}

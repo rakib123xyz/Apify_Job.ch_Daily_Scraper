@@ -1,0 +1,21 @@
+{
+    "title": "Python Playwright Scraper",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "start_urls": {
+            "title": "Start URLs",
+            "type": "array",
+            "description": "URLs to start with",
+            "prefill": [{ "url": "https://www.jobs.ch/de/stellenangebote/?term=elektriker" }],
+            "editor": "requestListSources"
+        },
+        "Noumber_of_days": {
+            "title": "Maximum Days to Scrape",
+            "type": "integer",
+            "description": "Number of days back to scrape job postings from (e.g., 1 for last 24 hours, 3 for last 3 days)",
+            "default": 1
+        }
+    },
+    "required": ["start_urls", "Noumber_of_days"]
+}

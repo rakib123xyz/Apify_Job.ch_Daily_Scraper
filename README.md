@@ -1,0 +1,54 @@
+# 🇨🇭 Job.ch Daily Scraper (Apify Actor)
+
+![Apify](https://img.shields.io/badge/Apify-Actor-orange?style=for-the-badge&logo=apify)
+![Python](https://img.shields.io/badge/Python-3.9%2B-blue?style=for-the-badge&logo=python)
+![Playwright](https://img.shields.io/badge/Playwright-Enabled-green?style=for-the-badge&logo=playwright)
+
+## 👋 Overview
+
+**Looking for an Apify Developer?** This project demonstrates a production-ready **Apify Actor** built for high-volume lead generation.
+
+It monitors **jobs.ch** (Switzerland's #1 job board) to identify companies hiring for specific roles. The data is extracted, normalized, and pushed to Apify Datasets, ready to fuel sales pipelines.
+
+## ⚡ Apify Skills Demonstrated
+
+This actor showcases advanced usage of the **Apify SDK for Python**:
+
+*   **Hybrid Architecture**: Combines **Playwright** (for complex UI interactions/cookies) with **HTTPX** (for high-speed API scraping), optimizing cost and speed on the Apify platform.
+*   **Apify Proxy & Anti-Blocking**: Implements smart proxy rotation and session management to bypass anti-bot protections.
+*   **Typed Input Schema**: Uses a strict `input_schema.json` for validation in the Apify Console.
+*   **Resilient Error Handling**: Features exponential backoff and automatic retries for network stability.
+*   **Structured Storage**: Outputs clean, normalized JSON to **Apify Datasets**.
+
+## 🚀 How to Run
+
+### Option 1: Deploy to Apify (Recommended)
+1.  Install the Apify CLI: `npm install -g apify-cli`
+2.  Login: `apify login`
+3.  Push to the platform:
+    ```bash
+    apify push
+    ```
+
+### Option 2: Local Development
+1.  Clone and install:
+    ```bash
+    git clone https://github.com/yourusername/Job-ch-daily-scraper.git
+    cd Job-ch-daily-scraper
+    pip install -r requirements.txt
+    playwright install firefox
+    ```
+2.  Set your Apify Proxy password in `src/main.py` or environment variables.
+3.  Run:
+    ```bash
+    python src/main.py
+    ```
+
+## 📦 Output Data
+The actor produces a structured dataset ideal for CRM integration:
+*   **Company Info**: Name, Website, Industry
+*   **Job Details**: Title, Description (Markdown), Location
+*   **Lead Contacts**: Name, Phone, Email (when available)
+
+---
+*Built to demonstrate Apify Actor development capabilities.*

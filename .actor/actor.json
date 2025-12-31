@@ -1,0 +1,21 @@
+{
+	"actorSpecification": 1,
+	"name": "Job-ch-daily-scraper",
+	"title": "Job.ch Daily Scraper",
+	"description": "Scrapes job details form jobs.ch .",
+	"version": "0.0",
+	"buildTag": "latest",
+	"meta": {
+		"templateId": "python-playwright"
+	},
+	"input": "./input_schema.json",
+	
+	"dockerfile": "../Dockerfile",
+	
+	
+	"storages": {
+		"dataset": "./output_schema.json"
+	}
+	
+
+}
